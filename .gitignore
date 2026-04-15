@@ -1,9 +1,38 @@
+# Exécutables compilés
 src/lire_fichier
 src/table_suffixes
 src/test_prog_options
 src/test_encoded_sequence
+src/test_read_cleaner
+src/test_hash_index
+src/test_read_mapper
+src/ngs_mapper
+
+# Fichiers objet et dépendances
 src/*.o
 src/.dep
 */ChangeLog
+
+# Sauvegardes éditeurs
 *~
+*.swp
+.DS_Store
+
+# Documentation Doxygen générée
 doc/docs/
+
+# Fichiers LaTeX intermédiaires
+rapport/*.aux
+rapport/*.log
+rapport/*.out
+rapport/*.toc
+rapport/*.bbl
+rapport/*.blg
+rapport/*.synctex.gz
+rapport/*.fdb_latexmk
+rapport/*.fls
+rapport/sections/*.aux
+
+# Garde le PDF compilé si tu veux qu'il soit visible sur GitLab
+# Sinon décommente la ligne suivante :
+# rapport/main.pdf
