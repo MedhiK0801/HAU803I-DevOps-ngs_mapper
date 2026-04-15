@@ -1,0 +1,7 @@
+phase	wall_seconds	max_rss_kb
+load_reference	1.267390	13496
+reverse_complement	0.048216	18024
+build_index_forward	5.939425	90472
+build_index_reverse	6.000687	163176
+map_reads	191.159495	163176
+TOTAL	204.415213	163176

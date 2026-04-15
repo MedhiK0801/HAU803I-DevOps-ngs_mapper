@@ -1,0 +1,21 @@
+> Ma_sequence_1 (longueur: 30) avec des minuscules ;-)
+ACGCTAGCAT
+cagcgatcag
+CGATCTAGTG
+
+; Ma_sequence_2 (longueur: 50) avec des symboles etendus
+CTBCACCTDA
+CHHCACACVA
+CACWSCACAC
+RCAACYCAKC
+CAMN.AAC-ACT
+
+; Ma_sequence_3 (longueur: 50) avec des espaces superflus et des commentaires
+  CTBCA CCTDA
+
+     CHHC ACA CVA
+ CACWSC ACAC ; un commentaire debile
+rcaacycakc
+CAMN.AAC-
+
+ACT

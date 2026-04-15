@@ -1,0 +1,7 @@
+Un fichier pas fasta, c'est typiquement du texte qui n'a rien à voir.
+
+Attention toutefois, une citation markdown peut faire croire que c'est
+du fasta:
+> Voici un exemple qui peut
+> faire croire à du fasta
+C'est effectivement pas de bol!

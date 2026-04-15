@@ -1,0 +1,9 @@
+src/lire_fichier
+src/table_suffixes
+src/test_prog_options
+src/test_encoded_sequence
+src/*.o
+src/.dep
+*/ChangeLog
+*~
+doc/docs/

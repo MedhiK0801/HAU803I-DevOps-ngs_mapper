@@ -1,0 +1,34 @@
+Settings are:
+ - verbosity level: info
+ - kmer-length: 11
+ - sequence type: unknown
+ - output filename: 'results_k/mapping/hash_k11.tsv' [existing file will be overwritten]
+ - reference filename(s):
+   - '../data/Ref.fasta'
+ - query file(s):
+   - '../data/run4.fastq'
+
+
+[ngs_mapper] reading reference '../data/Ref.fasta'...
+[ngs_mapper] reference total length: 4641652 bp
+[ngs_mapper] computing reverse complement of reference...
+[ngs_mapper] building hash index on forward strand (k=11)...
+[ngs_mapper] building hash index on reverse strand (k=11)...
+[ngs_mapper] using index type: hash_index
+[ngs_mapper] processing reads file '../data/run4.fastq'...
+
+[ngs_mapper] === SUMMARY ===
+  reads read     : 222275
+  rejected (N)   : 86
+  mapped         : 110544
+    unique exact : 20356
+    variation    : 38868
+    partial      : 51320
+  unmapped       : 111645
+[ngs_mapper] === BENCHMARK ===
+  load_reference : 1.269365 s ; max_rss_delta=13496 kB
+  reverse_complement : 0.048306 s ; max_rss_delta=18024 kB
+  build_index_forward : 4.014276 s ; max_rss_delta=299624 kB
+  build_index_reverse : 4.006376 s ; max_rss_delta=590440 kB
+  map_reads : 89.281337 s ; max_rss_delta=590440 kB
+  TOTAL : 98.619660 s ; peak_max_rss_delta=590440 kB
