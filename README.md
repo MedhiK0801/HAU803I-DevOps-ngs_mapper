@@ -236,15 +236,8 @@ des résultats figurent dans le rapport.
 Le rapport complet (~15 pages) décrit la démarche, les choix
 d'implémentation, les complexités théoriques de chaque structure,
 le protocole expérimental et l'analyse comparative avec BWA-MEM et
-Bowtie2. Il est rédigé en LaTeX dans `rapport/` et compilé via :
-
-```sh
-cd rapport/
-pdflatex main.tex
-bibtex main
-pdflatex main.tex
-pdflatex main.tex
-```
+Bowtie2. Il est disponible au format PDF :
+[`rapport_DevOps_Krajcovic_Medhi.pdf`](rapport_DevOps_Krajcovic_Medhi.pdf).
 
 ## Documentation
 
